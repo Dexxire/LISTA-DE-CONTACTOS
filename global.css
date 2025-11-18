@@ -1,0 +1,42 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+
+:root {
+    color-scheme: light dark;
+     
+    /* Color: light */
+    --border-color-light: rgba(2, 0, 0, 0.589);
+    --body-color-light: white;
+    --active-nav-menu-btn-color-light: rgb(239,239,239);
+    --text-color-light: black;
+
+    /* Color: dark */
+    --border-color-dark: rgba(71, 71, 71, 0.685);
+    --body-color-dark: rgb(21, 21, 21);
+    --active-nav-menu-btn-color-dark: rgb(239,239,239);
+    --text-color-dark: rgb(216, 216, 216);
+
+    /* Color */
+    --border-color: light-dark(var(--border-color-light), var(--border-color-dark));
+    --body-color: light-dark(var(--body-color-light), var(--body-color-dark));
+    --active-nav-menu-btn-color: light-dark(var(--active-nav-menu-btn-color-light), var(--active-nav-menu-btn-color-dark));
+    --text-color: light-dark(var(--text-color-light), var(--text-color-dark));
+
+    --max-width-page: 80rem;
+}
+
+body, h1, p {
+   margin: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
